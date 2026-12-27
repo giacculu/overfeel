@@ -1,11 +1,13 @@
 # Overfeel
 
-Un gioco in cui l'arma è quello che provi. Versione di prova, solo per Windows a 64 bit.
+Un gioco in cui l'arma è quello che provi. Beta 0.9.0, solo per Windows a 64 bit.
 
-**[Scarica il gioco](https://github.com/giacculu/overfeel/releases/latest/download/Overfeel-Windows.zip)** (50 MB)
+**[Scarica la beta](https://github.com/giacculu/overfeel/releases/latest/download/Overfeel-Beta-Windows.zip)** (52 MB)
 
 1. Tasto destro sullo zip, "Estrai tutto".
-2. Apri la cartella Overfeel e avvia `Overfeel.exe`.
-3. Se Windows non riconosce l'app: "Ulteriori informazioni", poi "Esegui comunque".
+2. Apri la cartella `Overfeel Beta` e avvia `Overfeel Beta.exe`.
+3. Se compare "PC protetto da Windows": "Ulteriori informazioni", poi "Esegui comunque". Il gioco non ha ancora una firma digitale.
 
-A game where your feelings are your weapons. Test build, Windows 64-bit only: unzip everything, then run `Overfeel.exe`.
+Dopo aver giocato, nel file `LEGGIMI - README.txt` ci sono cinque domande: rispondi a chi ti ha mandato il link.
+
+A game where your feelings are your weapons. Beta 0.9.0, Windows 64-bit only: unzip everything, then run `Overfeel Beta.exe`.
